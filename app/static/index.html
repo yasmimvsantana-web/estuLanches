@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c96a3d">
+  <title>EstuLanches | Cantina escolar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="EstuLanches, início">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Estu<strong>Lanches</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#menu-section">Cardápio</a>
+      <a href="#operations-section">Novo item</a>
+      <a href="#orders-section">Pedidos</a>
+    </nav>
+    <span class="tagline"><span class="status-dot"></span> Cantina escolar</span>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">FEITO COM CARINHO NA CANTINA</p>
+        <h1>Um recreio cheio de <span>sabor.</span></h1>
+        <p>Descubra os lanches de hoje e deixe cada pausa mais gostosa.</p>
+        <a class="button hero-button" href="#menu-section">Explorar cardápio <span aria-hidden="true">↗</span></a>
+        <p class="hero-caption">Fresquinho, gostoso e pertinho de você.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-sun"></div>
+        <div class="hero-plate"><span>🥪</span></div>
+        <span class="hero-sticker">pausa<br>deliciosa!</span>
+        <span class="hero-leaf leaf-one">✳</span>
+        <span class="hero-leaf leaf-two">✦</span>
+      </div>
+    </section>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section class="menu-section" id="menu-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ESCOLHIDOS COM CARINHO</p>
+          <h2>O cardápio de hoje</h2>
+        </div>
+        <span class="section-note">Tem gostinho de recreio feliz <span aria-hidden="true">✳</span></span>
+      </div>
+      <div id="menu" class="menu-list"></div>
+    </section>
+    <section class="operations-grid" id="operations-section">
+      <section class="panel">
+        <p class="eyebrow">NOVIDADE NO BALCÃO</p>
+        <h2>Adicionar um lanche</h2>
+        <form id="menu-form" class="form-grid">
+          <label>Nome<input name="name" maxlength="120" placeholder="Ex.: Pão de queijo" required></label>
+          <label>Preço (R$)<input name="price" type="number" min="0" step="0.01" placeholder="5,00" required></label>
+          <label class="wide">Descrição<input name="description" maxlength="500" placeholder="Ingredientes ou observações"></label>
+          <button type="submit" class="button">Adicionar ao cardápio <span aria-hidden="true">+</span></button>
+        </form>
+      </section>
+      <section class="panel order-panel">
+        <p class="eyebrow">ATENDIMENTO</p>
+        <h2>Montar um pedido</h2>
+        <form id="order-form">
+          <div id="order-items" class="order-items"></div>
+          <button type="submit" class="button" id="order-submit">Criar pedido</button>
+        </form>
+      </section>
+      <section class="panel orders-panel" id="orders-section">
+        <div class="section-title">
+          <div><p class="eyebrow">ACOMPANHAMENTO</p><h2>Pedidos recentes</h2></div>
+          <button id="refresh" class="text-button" type="button">Atualizar</button>
+        </div>
+        <div id="orders" class="orders"></div>
+      </section>
+    </section>
+  </main>
+  <footer>EstuLanches <span>•</span> Gestão simples, recreio mais leve.</footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
